@@ -1,6 +1,6 @@
 # Análise Exploratória e Pré-processamento do Spotify: Atributos de Áudio, Gêneros e Popularidade
 
-**MVP — Análise de Dados e Boas Práticas**  
+**MVP — Análise de Dados e Boas Práticas (PUC-Rio)**
 **Autor:** Daniel Marques Barbosa  
 **Matrícula:** 4052026000102  
 **Versão:** v1.0 (20/12/2026)
